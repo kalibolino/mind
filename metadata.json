@@ -1,0 +1,8 @@
+{
+  "name": "LogiCraft",
+  "description": "Multilingual brain games, mental math arena, interactive logic puzzles, and procedural math word problems platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
